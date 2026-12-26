@@ -1,8 +1,8 @@
 # Abdullah Rabi
 
-**Agentic AI & RAG Developer | Python, LangGraph, LLM Evaluation | Lahore, Pakistan**
+**Agentic AI Engineer | Python, LangGraph, RAG & LLM Evaluation | Lahore, Pakistan**
 
-I am an entry-level AI engineer and BS Computer Science graduate (June 2025) building independent projects in agentic AI, retrieval-augmented generation (RAG), and LLM evaluation. I completed the Huawei Certified AI Engineer (HCCDA-AI) program at CyberPulse Institute in October 2025, followed by 10 DeepLearning.AI short courses.
+I am an Agentic AI Engineer and BS Computer Science graduate (June 2025) building independent projects in agentic AI, retrieval-augmented generation (RAG), and LLM evaluation. I completed the Huawei Certified AI Engineer (HCCDA-AI) program at CyberPulse Institute in October 2025, followed by 10 DeepLearning.AI short courses.
 
 I am currently seeking a first remote junior AI/ML role or freelance project.
 
